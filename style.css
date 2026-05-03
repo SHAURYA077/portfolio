@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f1c;
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #050a14;
+}
+
+.logo span {
+    color: cyan;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero span {
+    color: cyan;
+}
+
+/* Cards */
+.card {
+    margin: 30px;
+    padding: 20px;
+    background: #111827;
+    border-radius: 10px;
+    box-shadow: 0 0 10px cyan;
+}
+
+/* Projects */
+#projects {
+    padding: 30px;
+}
+
+.project-box {
+    background: #111827;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px cyan;
+}
